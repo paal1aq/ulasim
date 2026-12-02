@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "generatedAt": "2026-11-27T10:36:03.133Z",
+    "generatedAt": "2026-12-02T05:28:42.665Z",
     "city": "Çanakkale",
     "activeTariffDate": "30 Kasım 2026",
     "weekendTariffDate": "28 Kasım 2026",
     "officialSourceUrl": "https://ulasim.canakkale.bel.tr/rehber/hatlar-otobus-saatleri/",
-    "pdfWeekdayUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/30-KASIM-12.pdf",
+    "pdfWeekdayUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/1-ARALIK.pdf",
     "pdfWeekendUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/28-KASIM-5.pdf"
   },
   "lines": {
@@ -103,7 +103,7 @@
           "subTitle": "İskele / Hüseyin Elbi Yurdu Yönü",
           "weekday": [
             "07:20",
-            "07:40",
+            "07:35",
             "08:00",
             "08:20",
             "08:40",
