@@ -1,12 +1,12 @@
 // State
 const EMBEDDED_SCHEDULE = {
   "metadata": {
-    "generatedAt": "2026-12-02T05:28:42.665Z",
+    "generatedAt": "2026-12-03T09:53:43.545Z",
     "city": "Çanakkale",
     "activeTariffDate": "30 Kasım 2026",
     "weekendTariffDate": "28 Kasım 2026",
     "officialSourceUrl": "https://ulasim.canakkale.bel.tr/rehber/hatlar-otobus-saatleri/",
-    "pdfWeekdayUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/1-ARALIK.pdf",
+    "pdfWeekdayUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/3-ARALIK-7.pdf",
     "pdfWeekendUrl": "https://ulasim.canakkale.bel.tr/wp-content/uploads/2018/02/28-KASIM-5.pdf"
   },
   "lines": {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ulasim-20261202-0528';
+const CACHE_NAME = 'ulasim-20261203-0953';
 const ASSETS = [
   './',
   './index.html',
